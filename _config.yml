@@ -18,6 +18,27 @@ social:
   links:
     - https://github.com/TumayTulgar
 
+# --- ANALİTİK VE YORUMLAR ---
+analytics:
+  goatcounter:
+    id: tumay
+
+pageviews:
+  provider: goatcounter
+
+comments:
+  provider: giscus
+  giscus:
+    repo: TumayTulgar/TumayTulgar.github.io
+    repo_id: R_kgDOQzJWhg
+    category: Announcements
+    category_id: DIC_kwDOQzJWhs4C08GL
+    mapping: pathname
+    strict: 0
+    input_position: bottom
+    lang: tr
+    reactions_enabled: 1
+
 # --- SİSTEM ---
 paginate: 10
 baseurl: ""
